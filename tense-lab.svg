@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<title id="title">Tense Lab — Simple Past and Present Perfect</title><desc id="desc">Two timelines: a blue past event and a mint connection towards the present reference point.</desc>
+<rect width="800" height="450" fill="#122c42"/>
+<rect x="37" y="33" width="38" height="38" rx="9" fill="none" stroke="#a7e4d4"/><text x="56" y="59" text-anchor="middle" fill="#a7e4d4" font-family="Arial,sans-serif" font-size="23" font-weight="bold">T</text>
+<g font-family="Arial,sans-serif"><text x="88" y="57" fill="#a7e4d4" font-size="14" letter-spacing="2" font-weight="bold">TENSE LAB · INTERACTIVE GRAMMAR</text><text x="42" y="122" fill="#fff" font-size="45" font-weight="bold">Past events.</text><text x="42" y="170" fill="#a7e4d4" font-size="45" font-weight="bold">Present connections.</text>
+<rect x="42" y="199" width="716" height="202" rx="18" fill="#1c394e" stroke="#547082"/>
+<text x="78" y="235" font-size="15" font-weight="bold" fill="#b9d6ff">SIMPLE PAST</text><text x="78" y="321" font-size="15" font-weight="bold" fill="#a7e4d4">PRESENT PERFECT</text><text x="681" y="234" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">NOW</text>
+<path d="M78 260H718 M78 346H718" stroke="#718a9c" stroke-width="2"/><path d="M681 244V374" stroke="#fff" stroke-width="2"/><circle cx="258" cy="260" r="9" fill="#9fc6fb"/><circle cx="258" cy="346" r="9" fill="#a7e4d4"/><path d="M270 346H676" stroke="#a7e4d4" stroke-width="4" stroke-dasharray="11 8"/>
+<text x="78" y="286" font-size="15" fill="#d7e5ed">I visited London in 2022.</text><text x="78" y="372" font-size="15" fill="#d7e5ed">I have visited London.</text><text x="42" y="429" font-size="13" font-weight="bold" fill="#a7e4d4" letter-spacing="1.5">EXPLORE · COMPARE · EXPLAIN</text></g></svg>
